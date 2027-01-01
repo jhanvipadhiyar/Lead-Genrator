@@ -1,0 +1,6 @@
+{
+  "name": "Fenestra",
+  "description": "AI-powered lead discovery, requirement qualification, architect network, and CRM platform for architectural aluminium and glass businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
